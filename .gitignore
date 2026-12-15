@@ -1,0 +1,8 @@
+# TTS model files are large and re-downloadable (see README)
+assets/tts/
+__pycache__/
+*.pyc
+output/_*
+output/sp_*
+output/*.wav
+output/*test*.mp4

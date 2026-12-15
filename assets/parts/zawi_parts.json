@@ -1,0 +1,38 @@
+{
+ "size": [
+  600,
+  670
+ ],
+ "leg": {
+  "file": "zawi_leg.png",
+  "pivot_in_sprite": [
+   68,
+   17
+  ],
+  "attach_l": [
+   385,
+   580
+  ],
+  "attach_r": [
+   287,
+   580
+  ],
+  "left_is_original": false
+ },
+ "arm": {
+  "file": "zawi_arm.png",
+  "pivot_in_sprite": [
+   156,
+   50
+  ],
+  "attach_l": [
+   295,
+   445
+  ],
+  "attach_r": [
+   377,
+   445
+  ],
+  "left_is_original": true
+ }
+}

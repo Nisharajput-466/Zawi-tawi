@@ -1,0 +1,38 @@
+{
+ "size": [
+  580,
+  680
+ ],
+ "leg": {
+  "file": "tawi_leg.png",
+  "pivot_in_sprite": [
+   96,
+   32
+  ],
+  "attach_l": [
+   250,
+   545
+  ],
+  "attach_r": [
+   374,
+   545
+  ],
+  "left_is_original": true
+ },
+ "arm": {
+  "file": "tawi_arm.png",
+  "pivot_in_sprite": [
+   142,
+   48
+  ],
+  "attach_l": [
+   265,
+   415
+  ],
+  "attach_r": [
+   359,
+   415
+  ],
+  "left_is_original": true
+ }
+}
